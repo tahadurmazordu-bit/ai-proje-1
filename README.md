@@ -1,22 +1,4 @@
-# hello world
-
-```
-/ (root)
-  index.html
-  login.html
-  app.html
-  auth.js
-  style.css
-```
-
----
-
-
-
----
-
-## 3) `style.css`
-```css
+#  hello world
 body {
   font-family: Arial, sans-serif;
   background: #0b1220;
@@ -64,11 +46,11 @@ button.secondary {
   color: #ff6b6b;
   margin-top: 10px;
 }
-```
 
----
 
-```
+
+
+
 <!doctype html>
 <html lang="tr">
 <head>
@@ -88,12 +70,11 @@ button.secondary {
   </div>
 </body>
 </html>
-```
 
----
 
-## 5) `login.html` (giriş + kayıt)
-```html
+
+
+
 <!doctype html>
 <html lang="tr">
 <head>
@@ -122,12 +103,12 @@ button.secondary {
   <script type="module" src="auth.js"></script>
 </body>
 </html>
-```
 
----
 
-## 6) `app.html` (giriş sonrası sayfa)
-```html
+
+
+
+
 <!doctype html>
 <html lang="tr">
 <head>
@@ -152,14 +133,9 @@ button.secondary {
   <script type="module" src="auth.js"></script>
 </body>
 </html>
-```
 
----
 
-## 7) `auth.js` (Firebase Auth kodu)
-Aşağıdaki dosyada **firebaseConfig** kısmını kendi Firebase ayarlarınla değiştir.
 
-```js
 // auth.js (ES Module)
 
 // 1) Firebase SDK (CDN)
